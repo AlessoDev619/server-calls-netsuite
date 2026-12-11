@@ -1,4 +1,4 @@
-//Modulos necesarios para el sevidor. HOLA MUNDO
+//Modulos necesarios para el sevidor.
 const express = require("express");
 const axios = require("axios");
 const OAuth = require("oauth-1.0a");
